@@ -1,0 +1,1 @@
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><TargetFramework>net10.0</TargetFramework><OutputType>Exe</OutputType><AssemblyName>QuickNetwork-Setup-win-x64</AssemblyName></PropertyGroup><ItemGroup><EmbeddedResource Include="../../artifacts/QuickNetwork-Desktop-win-x64.zip" LogicalName="Payload.zip" /></ItemGroup></Project>
